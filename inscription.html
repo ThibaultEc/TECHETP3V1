@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription — Les Foulées de la Boucle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">
+                <span class="brand-mark">FDB</span>
+                <span class="brand-name">Les Foulées de la Boucle</span>
+            </a>
+            <nav class="main-nav" aria-label="Navigation principale">
+                <a href="index.html" class="nav-link">Présentation</a>
+                <a href="course.html" class="nav-link">La Course</a>
+                <a href="programme.html" class="nav-link">Programme</a>
+                <a href="infos-pratiques.html" class="nav-link">Infos pratiques</a>
+                <a href="inscription.html" class="nav-link active nav-cta">Inscription</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <div class="container">
+                <p class="eyebrow">Ouverture des dossards · Édition 2027</p>
+                <h1>Prendre le départ des Foulées de la Boucle.</h1>
+                <p class="lead">
+                    Choisissez votre format et complétez le formulaire ci-dessous. Pour les courses
+                    chronométrées (10 km), une attestation PPS (Parcours Prévention Santé) de moins
+                    de 3 mois ou une licence FFA en cours de validité est requise.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div id="confirmation" class="confirmation-banner" role="status">
+                    <strong>Pré-inscription enregistrée (mode démonstration).</strong>
+                    <span>Merci pour votre intérêt ! Sur ce site statique universitaire, aucune donnée personnelle n'est stockée ni transmise.</span>
+                </div>
+
+                <div class="form-layout">
+                    <form class="registration-form" action="inscription.html#confirmation" method="get">
+                        <div class="section-header compact">
+                            <span class="section-index">01</span>
+                            <h2>Formulaire d'inscription</h2>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="prenom">Prénom *</label>
+                                <input type="text" id="prenom" name="prenom" placeholder="Ex. Camille" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="nom">Nom *</label>
+                                <input type="text" id="nom" name="nom" placeholder="Ex. Martin" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Adresse e-mail *</label>
+                                <input type="email" id="email" name="email" placeholder="camille.martin@exemple.fr" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="naissance">Date de naissance *</label>
+                                <input type="date" id="naissance" name="naissance" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="epreuve">Épreuve choisie *</label>
+                            <select id="epreuve" name="epreuve" required>
+                                <option value="">— Sélectionner un format —</option>
+                                <option value="10km">10 km — La Boucle Classique (15 € / 10 € étudiant)</option>
+                                <option value="5km-indiv">5 km — Sport-Santé individuel (10 € / 7 € étudiant)</option>
+                                <option value="5km-entreprise">5 km — Challenge Entreprises (équipe de 4 : 60 €)</option>
+                                <option value="1.5km">1,5 km — Boucle Famille &amp; Handisport (Gratuit / don libre)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="sas">Sas d'allure estimé (10 km / 5 km)</label>
+                                <select id="sas" name="sas">
+                                    <option value="non-concerne">Non concerné (marche / 1,5 km)</option>
+                                    <option value="moins-45">Moins de 45 min au 10 km</option>
+                                    <option value="45-55">Entre 45 et 55 min au 10 km</option>
+                                    <option value="plus-55">Plus de 55 min / allure loisir</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="structure">Club ou entreprise (facultatif)</label>
+                                <input type="text" id="structure" name="structure" placeholder="Ex. Université Paris Nanterre">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="besoins">Besoins spécifiques ou accessibilité (facultatif)</label>
+                            <textarea id="besoins" name="besoins" rows="3" placeholder="Précisez si vous participez en fauteuil, joëlette ou si vous avez besoin d'un accompagnement au départ."></textarea>
+                        </div>
+
+                        <div class="form-check">
+                            <input type="checkbox" id="reglement" name="reglement" required>
+                            <label for="reglement">
+                                J'accepte le règlement de la course et je m'engage à fournir mon attestation PPS
+                                ou ma licence sportive avant le retrait du dossard. *
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">Valider ma pré-inscription</button>
+                        <p class="form-note">
+                            * Formulaire de démonstration statique réalisé dans le cadre du projet M2 STAPS (aucune donnée n'est transmise ni enregistrée).
+                        </p>
+                    </form>
+
+                    <aside class="pricing-aside">
+                        <div class="skills-box">
+                            <p class="mono-label">Grille tarifaire 2027</p>
+                            <ul class="clean-list">
+                                <li>
+                                    <strong>10 km — La Boucle Classique</strong>
+                                    <span>15 € plein tarif · 10 € étudiants &amp; demandeurs d'emploi</span>
+                                </li>
+                                <li>
+                                    <strong>5 km — Sport-Santé &amp; Loisirs</strong>
+                                    <span>10 € individuel · 60 € par équipe entreprise (4 personnes)</span>
+                                </li>
+                                <li>
+                                    <strong>1,5 km — Famille &amp; Handisport</strong>
+                                    <span>Gratuit pour les moins de 12 ans et les équipages handisport</span>
+                                </li>
+                            </ul>
+                            <p class="status-note">
+                                1 € par dossard est reversé à une association francilienne de sport adapté.
+                            </p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p><strong>Les Foulées de la Boucle</strong> — Projet statique M2 STAPS · Thibault Eché</p>
+            <p class="mono-footnote">Université Paris Nanterre · 2026–2027</p>
+        </div>
+    </footer>
+
+</body>
+</html>
